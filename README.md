@@ -28,6 +28,8 @@ WEEK            R 2D 23H
 
 **USB를 뽑고** OLED에 인쇄된 핀 이름을 기준으로 아래처럼 연결하세요. 모듈마다 핀의 순서가 다를 수 있습니다.
 
+![Nano 33 BLE와 4핀 I²C OLED 배선도. Nano의 3V3, GND, A4, A5를 OLED의 VCC, GND, SDA, SCL에 각각 연결합니다.](docs/wiring.png)
+
 | OLED 핀 | Nano 핀 | 하는 일 |
 | --- | --- | --- |
 | GND | GND | 두 기기의 전압 기준을 연결합니다. |
@@ -36,6 +38,8 @@ WEEK            R 2D 23H
 | SCL | A5 | 데이터를 보내는 타이밍을 맞춥니다. |
 
 Nano 33 BLE의 신호 핀은 3.3V용입니다. 모듈의 **전원과 I²C 신호가 모두 3.3V를 지원**하는지 확인하세요. [Nano 33 BLE 핀 배치](https://docs.arduino.cc/resources/pinouts/ABX00030-full-pinout.pdf) · [Nano 33 BLE Rev2 핀 배치](https://docs.arduino.cc/resources/pinouts/ABX00071-full-pinout.pdf)
+
+KiCad에서 확인할 때는 [회로도 원본](hardware/board.kicad_sch)을 열면 됩니다. U1은 Nano, U2는 OLED이며, `PWR_FLAG`는 전기 규칙 검사에 공통 접지를 알려 주는 표시입니다. [회로도 미리보기](hardware/schematic.png) · [설계 설명](hardware/DESIGN.md)
 
 ## 2단계 · Arduino IDE 준비하기
 
